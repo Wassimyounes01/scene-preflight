@@ -8,6 +8,18 @@
 
 **Background mode** · **No renders** · **No changes saved to your scene** · **Tested with Blender 4.5.9**
 
+## Will the product stay in frame?
+
+A camera circles a perfume bottle. At frame 0 the label is centered, but by frame 11 the bottle is outside the shot. Choose `Bottle` as the subject and sample both frames. The report identifies the failed framing check so you can fix the camera path before rendering the sequence.
+
+- **Client handoff** — Require packed assets. Look for missing textures before passing the file to another artist.
+- **Lighting review** — Require a visible Sun and a connected glow effect. Catch a disabled light or a disconnected effect even when the scene opens normally.
+
+> [!TIP]
+> Try [the delivery check](#check-a-delivery-brief) on a copy of a trusted scene. Replace `Bottle` with the exact object name.
+
+An object can be in frame and still be hidden behind another object. Review a rendered preview for visibility and appearance.
+
 ## Run your first check
 
 Save `lookdev.py` next to a trusted, saved `shot.blend`. Open a terminal in that folder. The commands below assume `blender` is on your PATH. You can use the full path to the Blender executable instead.
