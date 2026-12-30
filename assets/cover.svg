@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="368" viewBox="0 0 1440 368" role="img" aria-labelledby="title desc">
+<title id="title">Scene Preflight</title>
+<desc id="desc">Check the scene before rendering.</desc>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#AFBFFF" opacity=".26"/></pattern>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#172744"/><stop offset="1" stop-color="#121720"/></linearGradient>
+</defs>
+<rect width="1440" height="368" rx="26" fill="url(#bg)"/>
+<rect x="964" y="0" width="476" height="368" fill="url(#grid)"/>
+<g fill="#AFBFFF" font-family="Arial,Helvetica,sans-serif">
+<path d="M73 62h11v24H73zm19-12h11v36H92zm19 5h11v31h-11z"/>
+<text x="140" y="81" font-size="24" letter-spacing="4" font-weight="700">BLENDER</text>
+<text x="68" y="208" font-size="91" fill="#fffbee" letter-spacing="-3" font-weight="700">Scene Preflight</text>
+<text x="74" y="289" font-size="42" letter-spacing="-.6">Check the scene before rendering.</text>
+</g>
+<g transform="translate(1207 184) rotate(-9)">
+<rect x="-126" y="-109" width="260" height="252" rx="50" fill="#11151f" stroke="#AFBFFF" stroke-width="4"/>
+<rect x="-118" y="-135" width="260" height="252" rx="50" fill="#AFBFFF"/>
+<g transform="translate(-68 -90)" fill="none" stroke="#172744" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="m80 13 62 34v66l-62 34-62-34V47zM18 47l62 34 62-34M80 81v66M48 30l63 34v24"/></g>
+</g></svg>
