@@ -20,6 +20,18 @@ A camera circles a perfume bottle. At frame 0 the label is centered, but by fram
 
 An object can be in frame and still be hidden behind another object. Review a rendered preview for visibility and appearance.
 
+## Catch a square export setting on a vertical campaign
+
+A chat assistant can specify a vertical video in the shot list. An artist opening a square project template can still inherit its old render dimensions.
+
+**Worked example** — Take a saved test scene with a camera, square pixels, no render border and output set to 1080 × 1080. Require `--expect portrait`. The report should flag the aspect ratio. Change the output to 1080 × 1920 at full scale, save the scene and run again with a fresh report filename.
+
+**What you gain** — Check the effective width and height before queueing a whole sequence. The portrait check should now pass. Render a preview to confirm the new crop still suits the composition.
+
+**When to keep it simple** — For one still, checking the settings by hand may be faster. The audit cannot judge the artwork.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 ## Run your first check
 
 Save `lookdev.py` next to a trusted, saved `shot.blend`. Open a terminal in that folder. The commands below assume `blender` is on your PATH. You can use the full path to the Blender executable instead.
